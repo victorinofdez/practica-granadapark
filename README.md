@@ -13,7 +13,7 @@ CSS3 → para los estilos y diseño visual.
 
 Clona este repositorio:
 ```bash
-git clone https://github.com/tuusuario/granadapark-web.git
+git clone https://github.com/victorinofdez/practica-granadapark.git
 ```
 Abre el archivo index.html en tu navegador.
 
